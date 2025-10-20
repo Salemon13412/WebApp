@@ -1,0 +1,4 @@
+#git ignore vendor
+vendor
+#git ingore .env
+.env
