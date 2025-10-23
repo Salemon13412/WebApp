@@ -2,3 +2,4 @@
 /vendor/
 #git ingore .env
 .env
+.gitignore
