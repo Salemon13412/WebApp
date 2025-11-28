@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Форма</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Форма</h1>
+<select id="formType">
+    <option value="register">Реєстрація</option>
+    <option value="feedback">Зворотний зв’язок</option>
+</select>
+<form id="mainForm">
+    <label>Ім’я:</label>
+    <input type="text" id="name" placeholder="Введіть ім’я">
+    <label>Email:</label>
+    <input type="email" id="email" placeholder="email@example.com">
+    <div id="registerFields">
+        <label>Пароль:</label>
+        <input type="password" id="password">
+        <label>Повтор пароля:</label>
+        <input type="password" id="passwordRepeat">
+    </div>
+    <div id="feedbackFields" style="display: none;">
+        <label>Повідомлення:</label>
+        <textarea id="message" placeholder="Ваше повідомлення..."></textarea>
+    </div>
+    <button type="submit">Надіслати</button>
+</form>
+<script src="script.js"></script>
+</body>
+</html>
